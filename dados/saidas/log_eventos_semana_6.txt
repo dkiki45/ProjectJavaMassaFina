@@ -1,0 +1,9 @@
+=== LOG DE EVENTOS DA FABRICA ===
+Simulacao da Semana Base: 6
+---------------------------------------------------------
+[2026-06-06 18:15:42.703] INICIO - Tratamento dos pedidos da semana 6
+[2026-06-06 18:15:42.738] FIM - Tratamento dos pedidos da semana 6
+[2026-06-06 18:15:42.738] INICIO - Producao da semana 7
+[2026-06-06 18:15:42.773] FIM - Producao da semana 7
+[2026-06-06 18:15:42.773] INICIO - Entregas da semana 8
+[2026-06-06 18:15:42.804] FIM - Entregas da semana 8
